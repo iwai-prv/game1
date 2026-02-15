@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mini Block Game</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="layout">
+      <section class="game-panel">
+        <h1>Mini Block Game</h1>
+        <canvas id="game" width="300" height="600" aria-label="ゲーム画面"></canvas>
+      </section>
+
+      <aside class="info-panel">
+        <p><strong>スコア:</strong> <span id="score">0</span></p>
+        <p><strong>レベル:</strong> <span id="level">1</span></p>
+        <p><strong>ライン:</strong> <span id="lines">0</span></p>
+
+        <h2>操作</h2>
+        <ul>
+          <li>← / → : 移動</li>
+          <li>↓ : 1マス落下</li>
+          <li>↑ : 回転</li>
+          <li>Space : 一気に落下</li>
+          <li>P : 一時停止</li>
+        </ul>
+
+        <button id="restart">リスタート</button>
+        <p id="status" aria-live="polite"></p>
+      </aside>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
